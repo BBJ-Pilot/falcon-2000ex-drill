@@ -1,0 +1,1389 @@
+[
+  {
+    "id": "rapid_depressurization",
+    "title": "RAPID DEPRESSURIZATION",
+    "category": "Pressurization & Oxygen",
+    "steps": [
+      {
+        "prompt": "Crew oxygen masks",
+        "answer": "Donned - 100%",
+        "distractors": [
+          "Donned - 100% + EMERGENCY",
+          "Donned - Normal",
+          "O'RIDE"
+        ]
+      },
+      {
+        "prompt": "AUDIO panel: MIC selector",
+        "answer": "Pressed out (MASK) - Tested",
+        "distractors": [
+          "VHF 1 - Selected",
+          "PA - Selected",
+          "INTERPHONE - Tested"
+        ]
+      },
+      {
+        "prompt": "INTERIOR LIGHTS: FASTEN BELTS and NO SMOKING pushbuttons",
+        "answer": "Status lights (both) Blue ON",
+        "distractors": [
+          "Amber ON",
+          "Unlighted - Checked",
+          "OFF"
+        ]
+      },
+      {
+        "prompt": "PAX OXYGEN controller",
+        "answer": "O'RIDE",
+        "distractors": [
+          "AUTO",
+          "NORMAL",
+          "CLOSE"
+        ]
+      },
+      {
+        "prompt": "Passenger masks",
+        "answer": "Donned - Checked",
+        "distractors": [
+          "Instructed",
+          "Donned - 100%",
+          "Deployed"
+        ]
+      },
+      {
+        "prompt": "ECS OXYGEN synoptic",
+        "answer": "Check PAX ON annunciation in ECS OXYGEN synoptic.",
+        "distractors": [
+          "Check HYDR 2 ISOL CLOSED in HYDR synoptic.",
+          "Check BUS TIED in ELEC synoptic.",
+          "Check BLEED CLOSED in BLEED synoptic."
+        ]
+      },
+      {
+        "prompt": "Next procedure",
+        "answer": "Apply EMERGENCY DESCENT procedure",
+        "distractors": [
+          "Maintain FL250",
+          "Initiate Drift Down",
+          "Select HYDR 2 ISOL CLOSE"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "emergency_descent",
+    "title": "EMERGENCY DESCENT",
+    "category": "Pressurization & Oxygen",
+    "steps": [
+      {
+        "prompt": "FASTEN BELTS and NO SMOKING",
+        "answer": "ON",
+        "distractors": [
+          "AUTO",
+          "Checked",
+          "OFF"
+        ]
+      },
+      {
+        "prompt": "Autopilot",
+        "answer": "Disengaged",
+        "distractors": [
+          "Engaged",
+          "TOGA Mode",
+          "Standby"
+        ]
+      },
+      {
+        "prompt": "Power Levers (both)",
+        "answer": "IDLE detent",
+        "distractors": [
+          "STOP",
+          "TO Detent",
+          "MAX Continuous"
+        ]
+      },
+      {
+        "prompt": "AIRBRAKES",
+        "answer": "Position 2",
+        "distractors": [
+          "Position 0",
+          "Position 1",
+          "As Required"
+        ]
+      },
+      {
+        "prompt": "Descent airspeed (smooth air conditions)",
+        "answer": "Mmo / Vmo",
+        "distractors": [
+          "Below 250 KIAS",
+          "M 0.80 / 300 KIAS",
+          "Below 260 KIAS / M 0.76"
+        ]
+      },
+      {
+        "prompt": "ATC transponder",
+        "answer": "MAYDAY code",
+        "distractors": [
+          "Standby",
+          "TA/RA Only",
+          "ALT OFF"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2_gens_fail",
+    "title": "2 GEN\u2019S FAIL",
+    "category": "Electrical",
+    "steps": [
+      {
+        "prompt": "LH and RH AUDIO panels",
+        "answer": "Select VHF 1",
+        "distractors": [
+          "Select VHF 2",
+          "MASK - Tested",
+          "PA - Selected"
+        ]
+      },
+      {
+        "prompt": "RADIOS window: transponder 1",
+        "answer": "Selected",
+        "distractors": [
+          "Standby",
+          "Transponder 2 Selected",
+          "ALT OFF"
+        ]
+      }
+    ],
+    "notes": [
+      "Both engine driven generators are no longer connected to the electrical distribution system.",
+      "Both GEN 1 and GEN 2 switches may automatically switch to off."
+    ]
+  },
+  {
+    "id": "both_hydr_system",
+    "title": "BOTH HYD SYSTEM FAILURE",
+    "category": "Hydraulics",
+    "steps": [
+      {
+        "prompt": "HYDR 2 ISOL Pushbutton",
+        "answer": "Pushed to set CLOSE",
+        "distractors": [
+          "Pushed to set OPEN",
+          "Pulled to ISOLATE",
+          "AUTO"
+        ]
+      },
+      {
+        "prompt": "\u2705 Status light",
+        "answer": "Amber CLOSE",
+        "distractors": [
+          "Blue ON",
+          "White OPEN",
+          "Amber CLOSED flashing then steady ON"
+        ]
+      },
+      {
+        "prompt": "Autopilot and YD",
+        "answer": "Disengaged",
+        "distractors": [
+          "Engaged",
+          "TOGA Mode",
+          "Standby"
+        ]
+      },
+      {
+        "prompt": "Airspeed",
+        "answer": "Below 260 KIAS / MI 0.76",
+        "distractors": [
+          "Below 250 KIAS",
+          "Below 190 KIAS / MI 0.70",
+          "Below 245 KIAS / MI 0.75"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "engines_all_out_cruise",
+    "title": "ENGINES: ALL OUT in Cruise condition (Windmill Airstart)",
+    "category": "Powerplant",
+    "steps": [
+      {
+        "prompt": "Power Levers (both)",
+        "answer": "IDLE",
+        "distractors": [
+          "STOP",
+          "TO Detent",
+          "MAX Continuous"
+        ]
+      },
+      {
+        "prompt": "Recommended Airspeed",
+        "answer": "M 0.8 / 300 KIAS",
+        "distractors": [
+          "Drift down index",
+          "Below 250 KIAS",
+          "Mmo / Vmo"
+        ]
+      },
+      {
+        "prompt": "Bus Tied",
+        "answer": "BUS TIED",
+        "distractors": [
+          "BUS ISOL",
+          "AUTO",
+          "ESSENTIAL ONLY"
+        ]
+      },
+      {
+        "prompt": "Start APU (if avlbl)",
+        "answer": "Below 35,000 ft",
+        "distractors": [
+          "Below 25,000 ft",
+          "Below 30,000 ft",
+          "Immediately"
+        ]
+      },
+      {
+        "prompt": "LH and RH AUDIO Panel",
+        "answer": "Select VHF 1 - MAYDAY",
+        "distractors": [
+          "Select VHF 1",
+          "MASK - Tested",
+          "Select VHF 2"
+        ]
+      },
+      {
+        "prompt": "Transponder 1",
+        "answer": "Selected - 7700",
+        "distractors": [
+          "Selected - 7600",
+          "Standby",
+          "Selected - 7500"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "engines_all_out_holding",
+    "title": "ENGINES: ALL OUT in Holding cond. (APU assist airstart)",
+    "category": "Powerplant",
+    "steps": [
+      {
+        "prompt": "Power Levers (both)",
+        "answer": "IDLE",
+        "distractors": [
+          "STOP",
+          "TO Detent",
+          "MAX Continuous"
+        ]
+      },
+      {
+        "prompt": "Recommended Airspeed",
+        "answer": "Drift down index",
+        "distractors": [
+          "M 0.8 / 300 KIAS",
+          "Below 250 KIAS",
+          "200 KIAS"
+        ]
+      },
+      {
+        "prompt": "Bus Tied",
+        "answer": "BUS TIED",
+        "distractors": [
+          "BUS ISOL",
+          "AUTO",
+          "OFF"
+        ]
+      },
+      {
+        "prompt": "Start APU (if avbl)",
+        "answer": "Below 35,000 ft",
+        "distractors": [
+          "Below 25,000 ft",
+          "Below 20,000 ft",
+          "Below 30,000 ft"
+        ]
+      },
+      {
+        "prompt": "LH and RH AUDIO panel",
+        "answer": "Select VHF 1 - MAYDAY",
+        "distractors": [
+          "Select VHF 1",
+          "MASK - Tested",
+          "Select VHF 2"
+        ]
+      },
+      {
+        "prompt": "Transponder 1",
+        "answer": "Selected - 7700",
+        "distractors": [
+          "Selected - 7600",
+          "Standby",
+          "Selected - 7500"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fire_eng_flight",
+    "title": "ENGINE FIRE (ENG 1)",
+    "category": "Fire Protection",
+    "steps": [
+      {
+        "header": "Engine on fire: ENG 1 or ENG 2",
+        "prompt": "\u27a1\ufe0f Power lever",
+        "answer": "STOP",
+        "distractors": [
+          "IDLE",
+          "TO Detent",
+          "MAX Continuous"
+        ]
+      },
+      {
+        "prompt": "\u27a1\ufe0f FIRE 1/SHUT OFF 1 Guarded pushbutton",
+        "answer": "Push",
+        "distractors": [
+          "Pull",
+          "Hold 5 seconds",
+          "Standby"
+        ]
+      },
+      {
+        "prompt": "\u2705 Status light (FIRE 1)",
+        "answer": "Amber CLOSED flashing then steady ON",
+        "distractors": [
+          "White DISCH 1 and DISCH 2",
+          "Amber DISCH 1",
+          "Blue ON"
+        ]
+      },
+      {
+        "prompt": "\u2705 Status lights (DISCH both lights)",
+        "answer": "White DISCH 1 and DISCH 2",
+        "distractors": [
+          "Amber DISCH 1 and DISCH 2",
+          "Amber CLOSED flashing then steady ON",
+          "Unlighted - Checked"
+        ]
+      },
+      {
+        "prompt": "Airspeed",
+        "answer": "Below 250 KIAS",
+        "distractors": [
+          "Below 260 KIAS / M 0.76",
+          "Below 190 KIAS / M 0.70",
+          "Below 245 KIAS / M 0.75"
+        ]
+      },
+      {
+        "prompt": "DISCH 1 safetied pushbutton",
+        "answer": "Pushed",
+        "distractors": [
+          "Pulled",
+          "Hold 5 seconds",
+          "Turned"
+        ]
+      },
+      {
+        "prompt": "\u2705 Status light (after DISCH 1)",
+        "answer": "Amber DISCH 1",
+        "distractors": [
+          "White DISCH 1 and DISCH 2",
+          "Amber DISCH 2",
+          "Amber CLOSED flashing then steady ON"
+        ]
+      },
+      {
+        "header": "If fire warning persists after 30 seconds:",
+        "prompt": "DISCH 2 safetied pushbutton",
+        "answer": "Pushed",
+        "distractors": [
+          "Pulled",
+          "Hold 5 seconds",
+          "Turned"
+        ]
+      },
+      {
+        "prompt": "\u2705 Status light (after DISCH 2)",
+        "answer": "Amber DISCH 2",
+        "distractors": [
+          "Amber DISCH 1",
+          "White DISCH 1 and DISCH 2",
+          "Amber CLOSED flashing then steady ON"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fire_eng_ground",
+    "title": "ENGINE FIRE ON GROUND (ENG 1)",
+    "category": "Fire Protection",
+    "steps": [
+      {
+        "prompt": "PARK BRAKE",
+        "answer": "First detent",
+        "distractors": [
+          "Set (Full)",
+          "Released",
+          "Emergency"
+        ]
+      },
+      {
+        "prompt": "[Engine on fire] \u27a1\ufe0f Power lever",
+        "answer": "STOP",
+        "distractors": [
+          "IDLE",
+          "MOTOR",
+          "IDLE detent"
+        ]
+      },
+      {
+        "prompt": "[Engine on fire] \u27a1\ufe0f FIRE 1/SHUT OFF 1 Guarded pushbutton",
+        "answer": "Push",
+        "distractors": [
+          "Pull",
+          "Hold 5 seconds",
+          "CLOSED (steady)"
+        ]
+      },
+      {
+        "prompt": "\u2705 Status light (FIRE 1)",
+        "answer": "Amber CLOSED flashing then steady ON",
+        "distractors": [
+          "White DISCH 1 and DISCH 2",
+          "Amber DISCH 1",
+          "Blue ON"
+        ]
+      },
+      {
+        "prompt": "\u2705 Status lights (DISCH both lights)",
+        "answer": "White DISCH 1 and DISCH 2",
+        "distractors": [
+          "Amber DISCH 1 and DISCH 2",
+          "Amber CLOSED flashing then steady ON",
+          "Unlighted - Checked"
+        ]
+      },
+      {
+        "prompt": "DISCH 1 safetied pushbutton",
+        "answer": "Pushed",
+        "distractors": [
+          "Pulled",
+          "Hold 5 seconds",
+          "Turned"
+        ]
+      },
+      {
+        "prompt": "\u2705 Status light (after DISCH 1)",
+        "answer": "Amber DISCH 1",
+        "distractors": [
+          "White DISCH 1 and DISCH 2",
+          "Amber DISCH 2",
+          "Amber CLOSED flashing then steady ON"
+        ]
+      },
+      {
+        "header": "And/Or",
+        "prompt": "DISCH 2 safetied pushbutton",
+        "answer": "Pushed",
+        "distractors": [
+          "Pulled",
+          "Hold 5 seconds",
+          "Turned"
+        ]
+      },
+      {
+        "prompt": "\u2705 Status light (after DISCH 2)",
+        "answer": "Amber DISCH 2",
+        "distractors": [
+          "Amber DISCH 1",
+          "White DISCH 1 and DISCH 2",
+          "Amber CLOSED flashing then steady ON"
+        ]
+      },
+      {
+        "prompt": "ATC",
+        "answer": "Notify",
+        "distractors": [
+          "MAYDAY",
+          "Transponder 7700",
+          "Standby"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tailpipe_fire_ground",
+    "title": "TAILPIPE FIRE (GROUND)",
+    "category": "Fire Protection",
+    "steps": [
+      {
+        "prompt": "Power Lever",
+        "answer": "STOP",
+        "distractors": [
+          "IDLE",
+          "MOTOR",
+          "TO Detent"
+        ]
+      },
+      {
+        "prompt": "Pedestal Engine Rotary Switch",
+        "answer": "MOTOR",
+        "distractors": [
+          "START",
+          "OFF",
+          "IGNITION"
+        ]
+      },
+      {
+        "prompt": "ENGINES: MAN START",
+        "answer": "Push and hold 1 second",
+        "distractors": [
+          "Push and release",
+          "Push and hold 5 seconds",
+          "Pull"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fire_apu",
+    "title": "FIRE APU",
+    "category": "Fire Protection",
+    "steps": [
+      {
+        "prompt": "FIRE APU/SHUT OFF guarded pushbutton",
+        "answer": "Pushed",
+        "distractors": [
+          "Pulled",
+          "Hold 5 seconds",
+          "Turned"
+        ]
+      },
+      {
+        "prompt": "\u2705 Status light (FIRE APU/SHUT OFF)",
+        "answer": "Amber CLOSED flashing then steady ON",
+        "distractors": [
+          "White part DISCH 1",
+          "Amber part DISCH 1",
+          "Blue ON"
+        ]
+      },
+      {
+        "prompt": "\u2705 Status light (APU DISCH 1)",
+        "answer": "White part DISCH 1",
+        "distractors": [
+          "Amber part DISCH 1",
+          "Amber CLOSED flashing then steady ON",
+          "Unlighted - Checked"
+        ]
+      },
+      {
+        "prompt": "Airspeed",
+        "answer": "Below 250 KIAS",
+        "distractors": [
+          "Below 260 KIAS / M 0.76",
+          "Below 190 KIAS / M 0.70",
+          "Below 245 KIAS / M 0.75"
+        ]
+      },
+      {
+        "prompt": "APU DISCH 1 safetied pushbutton",
+        "answer": "Pushed",
+        "distractors": [
+          "Pulled",
+          "Hold 5 seconds",
+          "Turned"
+        ]
+      },
+      {
+        "prompt": "\u2705 Status light (after DISCH 1 pushed)",
+        "answer": "Amber part DISCH 1",
+        "distractors": [
+          "White part DISCH 1",
+          "Amber CLOSED flashing then steady ON",
+          "Blue ON"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wheel_ovht",
+    "title": "WHEEL XX OVHT or WHEEL LH & RH OVHT",
+    "category": "Landing Gear & Brakes",
+    "steps": [
+      {
+        "prompt": "Airspeed (before gear extension)",
+        "answer": "Below 190 KIAS / M 0.70",
+        "distractors": [
+          "Below 245 KIAS / M 0.75",
+          "Below 250 KIAS",
+          "Below 260 KIAS / M 0.76"
+        ]
+      },
+      {
+        "prompt": "Landing Gear",
+        "answer": "Extended",
+        "distractors": [
+          "Up",
+          "Retracted",
+          "Checked"
+        ]
+      },
+      {
+        "prompt": "Airspeed (with gear extended)",
+        "answer": "Below 245 KIAS / M 0.75",
+        "distractors": [
+          "Below 190 KIAS / M 0.70",
+          "Below 250 KIAS",
+          "Below 260 KIAS / M 0.76"
+        ]
+      },
+      {
+        "prompt": "ANTI-ICE: BRAKE (if installed)",
+        "answer": "Unlighted - Checked",
+        "distractors": [
+          "ON",
+          "AUTO",
+          "Illuminated - Checked"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "forced_landing",
+    "title": "FORCED LANDING",
+    "category": "Emergency Landing & Evacuation",
+    "steps": [
+      {
+        "prompt": "Distress Message",
+        "answer": "MAYDAY",
+        "distractors": [
+          "PAN PAN",
+          "Notify ATC",
+          "Standby"
+        ]
+      },
+      {
+        "prompt": "ATC transponder",
+        "answer": "7700",
+        "distractors": [
+          "7600",
+          "7500",
+          "Standby"
+        ]
+      },
+      {
+        "prompt": "FASTEN BELTS and NO SMOKING",
+        "answer": "ON",
+        "distractors": [
+          "AUTO",
+          "Checked",
+          "OFF"
+        ]
+      },
+      {
+        "prompt": "Passengers",
+        "answer": "Instructed",
+        "distractors": [
+          "Donned - Checked",
+          "Evacuated",
+          "Seated"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ditching",
+    "title": "DITCHING",
+    "category": "Emergency Landing & Evacuation",
+    "steps": [
+      {
+        "prompt": "Distress Message",
+        "answer": "MAYDAY",
+        "distractors": [
+          "PAN PAN",
+          "Notify ATC",
+          "Standby"
+        ]
+      },
+      {
+        "prompt": "ATC transponder",
+        "answer": "7700",
+        "distractors": [
+          "7600",
+          "7500",
+          "Standby"
+        ]
+      },
+      {
+        "prompt": "Passengers",
+        "answer": "Instructed",
+        "distractors": [
+          "Donned - Checked",
+          "Evacuated",
+          "Seated"
+        ]
+      },
+      {
+        "prompt": "Life Jackets",
+        "answer": "Donned - Checked",
+        "distractors": [
+          "Inflated",
+          "Instructed",
+          "Stowed"
+        ]
+      },
+      {
+        "prompt": "FASTEN BELTS and NO SMOKING",
+        "answer": "ON",
+        "distractors": [
+          "AUTO",
+          "OFF",
+          "Checked"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "unreliable_airspeed",
+    "title": "UNRELIABLE AIRSPEED",
+    "category": "Flight Instruments & Air Data",
+    "steps": [
+      {
+        "prompt": "Autothrottle",
+        "answer": "Disconnected",
+        "distractors": [
+          "Engaged",
+          "TOGA Mode",
+          "Standby"
+        ]
+      },
+      {
+        "prompt": "Autopilot",
+        "answer": "Disengaged",
+        "distractors": [
+          "Engaged",
+          "TOGA Mode",
+          "Standby"
+        ]
+      },
+      {
+        "prompt": "YD",
+        "answer": "Disengaged",
+        "distractors": [
+          "Engaged",
+          "TOGA Mode",
+          "Standby"
+        ]
+      },
+      {
+        "prompt": "FPV (using Secondary Flight Display if necessary)",
+        "answer": "0\u00b0",
+        "distractors": [
+          "3\u00b0 nose up",
+          "5\u00b0 nose up",
+          "-3\u00b0"
+        ]
+      },
+      {
+        "prompt": "Pitch Attitude",
+        "answer": "Between 0\u00b0 and 3\u00b0 nose up",
+        "distractors": [
+          "5\u00b0 nose up",
+          "Between 3\u00b0 and 5\u00b0 nose up",
+          "0\u00b0"
+        ]
+      },
+      {
+        "prompt": "Engine Power",
+        "answer": "Smoothly fully forward",
+        "distractors": [
+          "TO Detent",
+          "MAX Continuous",
+          "IDLE"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "stall_recovery",
+    "title": "STALL RECOVERY SIMULTANEOUSLY and smoothly",
+    "category": "Flight Controls & Performance",
+    "steps": [
+      {
+        "prompt": "Autopilot and Autothrottle",
+        "answer": "Disconnect",
+        "distractors": [
+          "Engaged",
+          "TOGA Mode",
+          "Standby"
+        ]
+      },
+      {
+        "prompt": "Pitch Control",
+        "answer": "Nose Down",
+        "distractors": [
+          "Level the Wings",
+          "Smoothly Apply",
+          "Maintain"
+        ]
+      },
+      {
+        "prompt": "Bank",
+        "answer": "Wings Level",
+        "distractors": [
+          "80\u00b0 to 90\u00b0 Bank",
+          "Shortest Way",
+          "Hold Current"
+        ]
+      },
+      {
+        "prompt": "Power Levers",
+        "answer": "TO Detent",
+        "distractors": [
+          "IDLE Detent",
+          "STOP",
+          "MAX Continuous"
+        ]
+      },
+      {
+        "prompt": "AIRBRAKES",
+        "answer": "Position 0",
+        "distractors": [
+          "Position 2",
+          "As Required",
+          "Position 1"
+        ]
+      },
+      {
+        "prompt": "Pitch Trim",
+        "answer": "As Required",
+        "distractors": [
+          "Neutral",
+          "Nose Down",
+          "Disconnect"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "taws_pull_up",
+    "title": "TERRAIN AWARENESS WARNING - PULL UP in PDU",
+    "category": "Warnings & Avoidance",
+    "steps": [
+      {
+        "prompt": "Autopilot",
+        "answer": "Disconnect",
+        "distractors": [
+          "Engaged",
+          "TOGA Mode",
+          "Standby"
+        ]
+      },
+      {
+        "prompt": "Roll / Bank Action",
+        "answer": "Level the Wings",
+        "distractors": [
+          "Bank by the shortest way",
+          "Turn 30\u00b0",
+          "Hold Bank"
+        ]
+      },
+      {
+        "prompt": "Pitch Action",
+        "answer": "Execute a positive pull up",
+        "distractors": [
+          "Nose Down",
+          "Pitch 0\u00b0 to 3\u00b0",
+          "Follow FD"
+        ]
+      },
+      {
+        "prompt": "Power Levers",
+        "answer": "TO",
+        "distractors": [
+          "IDLE",
+          "STOP",
+          "MAX Continuous"
+        ]
+      },
+      {
+        "prompt": "AIRBRAKES",
+        "answer": "Position 0",
+        "distractors": [
+          "Position 2",
+          "As Required",
+          "Position 1"
+        ]
+      },
+      {
+        "prompt": "Slats-Flaps",
+        "answer": "SF 2 maximum",
+        "distractors": [
+          "SF 0 (Clean)",
+          "SF 3",
+          "SF 1"
+        ]
+      },
+      {
+        "prompt": "Landing Gear",
+        "answer": "Up",
+        "distractors": [
+          "Extended",
+          "Down",
+          "Checked"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tcas_ra",
+    "title": "TCAS RA - RESOLUTION ADVISORY",
+    "category": "Warnings & Avoidance",
+    "steps": [
+      {
+        "prompt": "Autopilot and Autothrottle",
+        "answer": "Disconnect",
+        "distractors": [
+          "Engaged",
+          "TOGA Mode",
+          "Standby"
+        ]
+      },
+      {
+        "prompt": "Maneuver Execution",
+        "answer": "Promptly and smoothly perform the evasive maneuver manually",
+        "distractors": [
+          "Follow Flight Director",
+          "Execute a positive pull up",
+          "Maintain current vertical speed"
+        ]
+      },
+      {
+        "prompt": "If stall, GPWS or windshear occurs",
+        "answer": "Stop evasive maneuver immediately & perform warning procedure",
+        "distractors": [
+          "Continue TCAS RA maneuver",
+          "Level wings and hold altitude",
+          "Select TA ONLY"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "unusual_attitude_nose_down",
+    "title": "UNUSUAL ATTITUDE RECOVERY - NOSE DOWN",
+    "category": "Flight Controls & Performance",
+    "steps": [
+      {
+        "prompt": "Autopilot and Autothrottle",
+        "answer": "Disconnect",
+        "distractors": [
+          "Engaged",
+          "TOGA Mode",
+          "Standby"
+        ]
+      },
+      {
+        "prompt": "Power levers",
+        "answer": "Idle detent",
+        "distractors": [
+          "TO Detent",
+          "STOP",
+          "MAX Continuous"
+        ]
+      },
+      {
+        "prompt": "Bank",
+        "answer": "Wings level",
+        "distractors": [
+          "80\u00b0 to 90\u00b0 Bank",
+          "Shortest Way",
+          "30\u00b0 Max"
+        ]
+      },
+      {
+        "prompt": "AIRBRAKES handle",
+        "answer": "As required",
+        "distractors": [
+          "Position 0",
+          "Position 2",
+          "Position 1"
+        ]
+      },
+      {
+        "prompt": "Nose up pitch control",
+        "answer": "Smoothly apply",
+        "distractors": [
+          "Nose down",
+          "Hold current pitch",
+          "Execute a positive pull up"
+        ]
+      },
+      {
+        "header": "When airplane nose is close to horizon:",
+        "prompt": "AIRBRAKES handle",
+        "answer": "Position 0",
+        "distractors": [
+          "Position 2",
+          "As required",
+          "Position 1"
+        ]
+      },
+      {
+        "prompt": "Thrust / Power levers",
+        "answer": "Adjust",
+        "distractors": [
+          "TO Detent",
+          "Idle detent",
+          "STOP"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "unusual_attitude_nose_up",
+    "title": "UNUSUAL ATTITUDE RECOVERY - NOSE UP",
+    "category": "Flight Controls & Performance",
+    "steps": [
+      {
+        "prompt": "Autopilot and Autothrottle",
+        "answer": "Disconnect",
+        "distractors": [
+          "Engaged",
+          "TOGA Mode",
+          "Standby"
+        ]
+      },
+      {
+        "prompt": "Power Levers",
+        "answer": "TO Detent",
+        "distractors": [
+          "IDLE Detent",
+          "STOP",
+          "MAX Continuous"
+        ]
+      },
+      {
+        "prompt": "Bank the airplane by the shortest way",
+        "answer": "80\u00b0 to 90\u00b0 Bank",
+        "distractors": [
+          "Wings Level",
+          "45\u00b0 to 60\u00b0 Bank",
+          "30\u00b0 Bank"
+        ]
+      },
+      {
+        "prompt": "AIRBRAKES",
+        "answer": "Position 0",
+        "distractors": [
+          "Position 2",
+          "As Required",
+          "Position 1"
+        ]
+      },
+      {
+        "prompt": "[When nose is close to horizon] Bank",
+        "answer": "Wings Level",
+        "distractors": [
+          "80\u00b0 to 90\u00b0 Bank",
+          "Hold Bank",
+          "Shortest Way"
+        ]
+      },
+      {
+        "prompt": "[When nose is close to horizon] Thrust",
+        "answer": "Adjust",
+        "distractors": [
+          "TO Detent",
+          "Idle Detent",
+          "MAX Continuous"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "windshear",
+    "title": "WINDSHEAR RECOVERY",
+    "category": "Warnings & Avoidance",
+    "steps": [
+      {
+        "prompt": "GA or TOGA pushbutton",
+        "answer": "Pressed",
+        "distractors": [
+          "Pulled",
+          "Hold 5 seconds",
+          "Checked"
+        ]
+      },
+      {
+        "prompt": "Autothrottle",
+        "answer": "Disconnected",
+        "distractors": [
+          "Engaged",
+          "TOGA Mode",
+          "Standby"
+        ]
+      },
+      {
+        "prompt": "Power levers",
+        "answer": "TO",
+        "distractors": [
+          "IDLE",
+          "STOP",
+          "MAX Continuous"
+        ]
+      },
+      {
+        "prompt": "AIRBRAKE handle",
+        "answer": "Position \u201c0\u201d",
+        "distractors": [
+          "Position \u201c2\u201d",
+          "As Required",
+          "Position \u201c1\u201d"
+        ]
+      },
+      {
+        "prompt": "Slats-flaps handle",
+        "answer": "SF 2 maximum",
+        "distractors": [
+          "SF 0",
+          "SF 3",
+          "SF 1"
+        ]
+      },
+      {
+        "prompt": "Landing gear handle",
+        "answer": "Up",
+        "distractors": [
+          "Extended",
+          "Down",
+          "Checked"
+        ]
+      }
+    ],
+    "notes": [
+      "Follow Flight Director guidance",
+      "Gear Up at Captains discretion",
+      "Disregard amber Low Speed Cue and TOO LOW FLAPS voice warning"
+    ]
+  },
+  {
+    "id": "air_conditioning_smoke",
+    "title": "AIR CONDITIONING SMOKE: smoke at air con outlets",
+    "category": "Smoke & Fumes",
+    "steps": [
+      {
+        "prompt": "Crew Oxygen Masks",
+        "answer": "Donned - 100% + EMERGENCY",
+        "distractors": [
+          "Donned - 100%",
+          "Donned - Normal",
+          "O'RIDE"
+        ]
+      },
+      {
+        "prompt": "Smoke goggles",
+        "answer": "Donned - Vent valve open",
+        "distractors": [
+          "Donned - Vent valve closed",
+          "Stowed",
+          "Checked"
+        ]
+      },
+      {
+        "prompt": "AUDIO panel: MIC selector",
+        "answer": "MASK - Tested",
+        "distractors": [
+          "VHF 1 - Selected",
+          "PA - Selected",
+          "INTERPHONE"
+        ]
+      },
+      {
+        "prompt": "NO SMOKING",
+        "answer": "ON",
+        "distractors": [
+          "AUTO",
+          "OFF",
+          "Checked"
+        ]
+      },
+      {
+        "prompt": "[Only if no flame in cabin] PAX OXYGEN controller",
+        "answer": "O'RIDE",
+        "distractors": [
+          "AUTO",
+          "NORMAL",
+          "CLOSE"
+        ]
+      },
+      {
+        "prompt": "[Only if no flame in cabin] Passenger masks",
+        "answer": "Donned - Checked",
+        "distractors": [
+          "Instructed",
+          "Donned - 100%",
+          "Stowed"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "electrical_smoke_or_fire",
+    "title": "ELECTRICAL SMOKE OR FIRE: smoke & unusual odors",
+    "category": "Smoke & Fumes",
+    "steps": [
+      {
+        "prompt": "Crew Oxygen Masks",
+        "answer": "Donned - 100% + EMERGENCY",
+        "distractors": [
+          "Donned - 100%",
+          "Donned - Normal",
+          "O'RIDE"
+        ]
+      },
+      {
+        "prompt": "Smoke goggles",
+        "answer": "Donned - Vent valve open",
+        "distractors": [
+          "Donned - Vent valve closed",
+          "Stowed",
+          "Checked"
+        ]
+      },
+      {
+        "prompt": "AUDIO panel: MIC selector",
+        "answer": "MASK - Tested",
+        "distractors": [
+          "VHF 1 - Selected",
+          "PA - Selected",
+          "INTERPHONE"
+        ]
+      },
+      {
+        "prompt": "NO SMOKING",
+        "answer": "ON",
+        "distractors": [
+          "AUTO",
+          "OFF",
+          "Checked"
+        ]
+      },
+      {
+        "prompt": "[Only If No Flame In The Cabin] PAX OXYGEN controller",
+        "answer": "O'RIDE",
+        "distractors": [
+          "AUTO",
+          "NORMAL",
+          "CLOSE"
+        ]
+      },
+      {
+        "prompt": "[Only If No Flame In The Cabin] Passenger masks",
+        "answer": "Donned - Checked",
+        "distractors": [
+          "Instructed",
+          "Donned - 100%",
+          "Stowed"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "smoke_removal",
+    "title": "SMOKE REMOVAL",
+    "category": "Smoke & Fumes",
+    "steps": [
+      {
+        "prompt": "Crew Oxygen masks",
+        "answer": "Donned - 100% + EMERGENCY",
+        "distractors": [
+          "Donned - 100%",
+          "Donned - Normal",
+          "O'RIDE"
+        ]
+      },
+      {
+        "prompt": "Smoke Goggles",
+        "answer": "Donned - Vent Valve open",
+        "distractors": [
+          "Donned - Vent Valve closed",
+          "Stowed",
+          "Checked"
+        ]
+      },
+      {
+        "prompt": "AUDIO panel: MIC selector",
+        "answer": "MASK - Tested",
+        "distractors": [
+          "VHF 1 - Selected",
+          "PA - Selected",
+          "INTERPHONE"
+        ]
+      },
+      {
+        "prompt": "NO SMOKING",
+        "answer": "ON",
+        "distractors": [
+          "AUTO",
+          "OFF",
+          "Checked"
+        ]
+      },
+      {
+        "prompt": "[Only if No Flame in Cabin] PAX OXYGEN controller",
+        "answer": "O'RIDE",
+        "distractors": [
+          "AUTO",
+          "NORMAL",
+          "CLOSE"
+        ]
+      },
+      {
+        "prompt": "[Only if No Flame in Cabin] Passenger masks",
+        "answer": "Donned - Checked",
+        "distractors": [
+          "Instructed",
+          "Donned - 100%",
+          "Stowed"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "emergency_evacuation",
+    "title": "EMERGENCY EVACUATION",
+    "category": "Emergency Landing & Evacuation",
+    "steps": [
+      {
+        "prompt": "PARK BRAKE",
+        "answer": "First Detent",
+        "distractors": [
+          "Set",
+          "Released",
+          "Checked"
+        ]
+      },
+      {
+        "prompt": "ATC - Distress transmission",
+        "answer": "Notify",
+        "distractors": [
+          "MAYDAY",
+          "Transponder 7700",
+          "Standby"
+        ]
+      },
+      {
+        "prompt": "Passengers",
+        "answer": "Instructed",
+        "distractors": [
+          "Donned - Checked",
+          "Seated",
+          "Belts Fastened"
+        ]
+      }
+    ]
+  }
+]
